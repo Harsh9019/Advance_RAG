@@ -1,0 +1,22 @@
+# Core
+python-dotenv
+streamlit
+pillow
+numpy
+torch
+
+# PDF parsing
+PyMuPDF
+
+# LangChain core pieces
+langchain-core
+langchain-community
+
+# HuggingFace for CLIP
+transformers
+
+# FAISS vector store
+faiss-cpu
+
+# Google Gemini 
+google-generativeai
