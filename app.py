@@ -171,8 +171,7 @@ if uploaded_pdf:
     vector_store = process_pdf(uploaded_pdf)
 
     # Initialize Gemini model
-    model = genai.GenerativeModel("gemini-2.0-flash")  # or "gemini-2.0-pro" if you need higher quality
-
+    model = genai.GenerativeModel("gemini-3.8-flash")
     query = st.text_input("Ask a question about the document:")
     if st.button("Get Answer") and query:
         with st.spinner("Retrieving and generating answer..."):
